@@ -1,16 +1,28 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-cabecera-oscuro.png">
+  <img src="github-cabecera-claro.png" alt="Idiot at Coding, desarrollador frontend. Wrong in public. Right in the diff.">
+</picture>
 
-<!--
-**idiotatcoding/idiotatcoding** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Idiot at Coding `[sic]`
 
-Here are some ideas to get you started:
+Soy desarrollador frontend. Construyo cosas, las rompo y apunto por qué.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Aquí verás qué funciona, qué no y qué aprendí por el camino.
+
+### Cómo leer mis repos
+
+| Estado | Significa |
+| --- | --- |
+| `[estable]` | Se puede usar |
+| `[beta]` | Funciona, con notas |
+| `[roto]` | Sé que falla |
+| `[cuarentena]` | Experimento: no te fíes |
+| `[archivado]` | Ya no lo mantengo |
+
+### Dónde encontrarme
+
+- Web: [idiotatcoding.com](https://idiotatcoding.com)
+- X: [@idiotatcoding](https://x.com/idiotatcoding)
+- YouTube: [@idiotatcoding](https://www.youtube.com/@idiotatcoding)
+
+¿Has visto un error? Abre un issue. Probablemente era yo.
